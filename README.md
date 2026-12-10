@@ -35,6 +35,6 @@ A full-stack Stock Management System built for **Algérie Télécom** as a final
 
 ## Access URLs
 
-- **Web App**: `http://localhost:8080`
+-- **Web App**: `http://localhost:8080`
 - **Swagger API Docs**: `http://localhost:3000/api/docs`
 - **API Healthcheck**: `http://localhost:3000/api/health`
