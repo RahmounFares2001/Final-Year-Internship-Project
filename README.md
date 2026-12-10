@@ -1,4 +1,4 @@
-# Algérie Télécom – Stock Management System (PFE)
+# Algérie Télécom – Stock Management System 
 
 A full-stack Stock Management System built for **Algérie Télécom** as a final-year internship project (PFE). It centralizes telecom equipment and IT inventory management across central warehouses, secondary depots, and regional agencies.
 
